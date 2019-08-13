@@ -33,11 +33,11 @@ You can break out the layers into categories:
 
 ## Protocols
 |     Layer     |     Protocol      |
-| ------------- |:-----------------:|
+|:-------------:|:-----------------:|
 | Physical      | Symbol            |
 | Data Link     | Frame             |
 | Network       | Packet            |
 | Transport     | Segment, Datagram |
-| Session                           |
-| Presentation    Data              |
-| Application                       |
+| Session       | Data              |
+| Presentation  | Data              |
+| Application   | Data              |
