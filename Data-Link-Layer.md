@@ -45,9 +45,11 @@ The preamble can be broken down into two parts, buffer/clock bytes and the start
 
 ### Destination MAC Address
 
+The device MAC address of the where the frame is headed to.
 
 ### Source MAC Address
 
+The device MAC address where the frame is coming from.
 
 ### Tag
 
