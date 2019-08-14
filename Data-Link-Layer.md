@@ -6,7 +6,7 @@
 ## Protocol
 Ethernet
 
-## Data
+## Data Encapsulation
 Frame
 
 ## Structure
@@ -35,7 +35,7 @@ Maximum: 1530
 
 ### Preamble
 
-The preamble can be broken down into two parts, buffer/clock bits and the start frame delimiter (SFD)
+The preamble can be broken down into two parts, buffer/clock bytes and the start frame delimiter (SFD)
 
 **Buffer/Clock Bits -** The first 7 bytes of the preamble are used as a buffer or to sync clocks between links for data velocity.
 
