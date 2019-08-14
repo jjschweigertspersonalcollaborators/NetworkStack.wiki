@@ -26,14 +26,6 @@ This is using the IEEE 802.3 Ethernet Frame Structure
 
 <br>
 
-**Frame Sizes (byte)**
-
-Minimum: 30
-
-Maximum: 1530
-
-<br>
-
 ## Frame Parts
 
 ### Preamble
