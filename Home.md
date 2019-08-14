@@ -18,7 +18,7 @@ The 7 layers (from lowest to highest level):
 
 Each layer serves the layer above it so each layer is coupled. For instance, the data link layer would not be able to function if not for the physical layer creating the physical connection. The physical layer serves the data link layer by responding to requests from the data link layer. The same process is followed all the way up the layer tree to the Application layer which, in the end, relies on the physical layer to service it's requests after going through the other layers.
 
-You can break out the layers into categories:
+You can break out the layers into categories, media and host layers.
 
 ## Media Layers
 * **Physical** - Involves the transmission and reception of raw bit streams over a physical medium
