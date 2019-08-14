@@ -24,7 +24,9 @@ Frame
 | 6 | Flag | 1 |
 
 __Packet Sizes Without Payload (byte)__
+
 Minimum: 7
+
 Maximum: 10
 
 ### HDLC
