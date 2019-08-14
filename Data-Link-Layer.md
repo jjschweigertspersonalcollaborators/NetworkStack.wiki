@@ -23,6 +23,7 @@ Frame
 | 5 | FCS | 2-4 |
 | 6 | Flag | 1 |
 
+-
 
 **Packet Sizes Without Payload (byte)**
 
