@@ -23,5 +23,8 @@ Frame
 | 5 | FCS | 2-4 |
 | 6 | Flag | 1 |
 
+__Packet Sizes Without Payload (byte)__
+Minimum: 7
+Maximum: 10
 
 ### HDLC
