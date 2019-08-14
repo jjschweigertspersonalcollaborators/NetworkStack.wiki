@@ -36,9 +36,14 @@ Maximum: 1530
 
 ### Preamble
 
-**Buffer/Clock Bits -** The first 7 bytes of the preamble are used as a buffer or to sync clocks between links for data velocity.
 
-**SFD -** The last byte signals where the preamble ends and where the proceeding Ethernet frame begins.
+**Buffer/Clock Bits** 
+
+The first 7 bytes of the preamble are used as a buffer or to sync clocks between links for data velocity.
+
+**SFD** 
+
+The last byte signals where the preamble ends and where the proceeding Ethernet frame begins.
 
 <br>
 
@@ -46,9 +51,13 @@ Maximum: 1530
 
 The device MAC address of the where the frame is headed to.
 
+<br>
+
 ### Source MAC Address
 
 The device MAC address where the frame is coming from.
+
+<br>
 
 ### Tag
 
