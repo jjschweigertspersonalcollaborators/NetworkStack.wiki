@@ -38,7 +38,7 @@ The first 7 bytes of the preamble are used as a buffer or to sync clocks between
 
 <br>
 
-**SFD** 
+**Start Frame Delimiter (SFD)** 
 
 The last byte signals where the preamble ends and where the proceeding Ethernet frame begins.
 
