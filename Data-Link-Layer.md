@@ -13,7 +13,8 @@ Frame
 
 | Index | Name | Size (byte) |
 | ----- | ---- | ----------- |
-| 0 | Preamble | 8 | 
+| 0 | Preamble | 7 |
+| 0 | Start Frame Delimeter | 1 | 
 | 1 | Destination MAC Address | 6 |
 | 2 | Source MAC Address | 6 |
 | 3 | Tag | 4 |
@@ -35,11 +36,9 @@ Maximum: 1530
 
 ### Preamble
 
-The preamble can be broken down into two parts, buffer/clock bytes and the start frame delimiter (SFD)
-
 **Buffer/Clock Bits -** The first 7 bytes of the preamble are used as a buffer or to sync clocks between links for data velocity.
 
-**SFD -** The last byte signals where the preamble ends and where the proceeding ethernet frame begins.
+**SFD -** The last byte signals where the preamble ends and where the proceeding Ethernet frame begins.
 
 <br>
 
