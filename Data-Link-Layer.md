@@ -12,23 +12,17 @@ Frame
 
 ## Structure
 
-### PPP
 | Index | Name | Size (byte) |
-| ------------- | ----------------- | ----------------- |
-| 0 | Flag | 1 |
-| 1 | Address | 1 |
-| 2 | Control | 1 |
-| 3 | Protocol | 1-2 |
-| 4 | Payload | Var |
-| 5 | FCS | 2-4 |
-| 6 | Flag | 1 |
+| 0 | Preamble | 8 |
+| 1 | Destination Address | 6 |
+| 2 | Source Address | 6 |
+| 3 | Tag | 4 |
+| 4 | Ether-Type | 2 |
+| 5 | Payload | 0-1500 |
+| 6 | FCS | 4 |
 
 <br>
 
-**Packet Sizes Without Payload (byte)**
-
-Minimum: 7
-
-Maximum: 10
-
-### HDLC
+**Frame Sizes (byte)**
+Minimum: 30
+Maximum: 1530
