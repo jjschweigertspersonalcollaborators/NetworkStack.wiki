@@ -36,10 +36,13 @@ Maximum: 1530
 
 ### Preamble
 
+<br>
 
 **Buffer/Clock Bits** 
 
 The first 7 bytes of the preamble are used as a buffer or to sync clocks between links for data velocity.
+
+<br>
 
 **SFD** 
 
