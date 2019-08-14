@@ -11,16 +11,18 @@ Frame
 
 ## Structure
 
+This is using the IEEE 802.3 Ethernet Frame Structure
+
 | Index | Name | Size (byte) |
 | ----- | ---- | ----------- |
 | 0 | Preamble | 7 |
 | 0 | Start Frame Delimeter | 1 | 
 | 1 | Destination MAC Address | 6 |
 | 2 | Source MAC Address | 6 |
-| 3 | Tag | 4 |
-| 4 | Ether-Type | 2 |
+| 4 | Type or Length | 2 |
 | 5 | Payload | 0-1500 |
-| 6 | FCS | 4 |
+| 6 | Pad | 0-46 |
+| 7 | Checksum | 4 |
 
 <br>
 
@@ -62,13 +64,17 @@ The device MAC address where the frame is coming from.
 
 <br>
 
-### Tag
+### Type/Length
 
-
-### Ether-Type
-
+<br>
 
 ### Payload
 
+<br>
 
-### FCS
+### Pad
+
+<br>
+
+### Checksum
+
