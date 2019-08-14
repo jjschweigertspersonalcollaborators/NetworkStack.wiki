@@ -4,8 +4,7 @@
 
 
 ## Protocol
-* Point to Point Protocol (PPP)
-* High Level Data Link Control (HDLC)
+Ethernet
 
 ## Data
 Frame
@@ -14,9 +13,9 @@ Frame
 
 | Index | Name | Size (byte) |
 | ----- | ---- | ----------- |
-| 0 | Preamble | 8 |
-| 1 | Destination Address | 6 |
-| 2 | Source Address | 6 |
+| 0 | Preamble | 8 | 
+| 1 | Destination MAC Address | 6 |
+| 2 | Source MAC Address | 6 |
 | 3 | Tag | 4 |
 | 4 | Ether-Type | 2 |
 | 5 | Payload | 0-1500 |
@@ -29,3 +28,34 @@ Frame
 Minimum: 30
 
 Maximum: 1530
+
+<br>
+
+## Frame Parts
+
+### Preamble
+
+The preamble can be broken down into two parts, buffer/clock bits and the start frame delimiter (SFD)
+
+**Buffer/Clock Bits -** The first 7 bytes of the preamble are used as a buffer or to sync clocks between links for data velocity.
+
+**SFD -** The last byte signals where the preamble ends and where the proceeding ethernet frame begins.
+
+<br>
+
+### Destination MAC Address
+
+
+### Source MAC Address
+
+
+### Tag
+
+
+### Ether-Type
+
+
+### Payload
+
+
+### FCS
