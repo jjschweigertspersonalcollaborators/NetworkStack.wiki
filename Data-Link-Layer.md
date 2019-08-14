@@ -25,5 +25,7 @@ Frame
 <br>
 
 **Frame Sizes (byte)**
+
 Minimum: 30
+
 Maximum: 1530
