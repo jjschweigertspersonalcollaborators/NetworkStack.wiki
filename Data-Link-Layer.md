@@ -23,7 +23,7 @@ Frame
 | 5 | FCS | 2-4 |
 | 6 | Flag | 1 |
 
-__Packet Sizes Without Payload (byte)__
+_Packet Sizes Without Payload (byte)_
 
 Minimum: 7
 
