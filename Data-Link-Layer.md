@@ -13,10 +13,15 @@ Frame
 ## Structure
 
 ### PPP
-| Index | Name | Size |
+| Index | Name | Size (byte) |
 | ------------- | ----------------- | ----------------- |
-| Physical    | Symbol          | poop |
-
+| 0 | Flag | 1 |
+| 1 | Address | 1 |
+| 2 | Control | 1 |
+| 3 | Protocol | 1-2 |
+| 4 | Payload | Var |
+| 5 | FCS | 2-4 |
+| 6 | Flag | 1 |
 
 
 ### HDLC
