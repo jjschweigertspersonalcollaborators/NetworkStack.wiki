@@ -13,6 +13,7 @@ Frame
 ## Structure
 
 | Index | Name | Size (byte) |
+| ----- | ---- | ----------- |
 | 0 | Preamble | 8 |
 | 1 | Destination Address | 6 |
 | 2 | Source Address | 6 |
