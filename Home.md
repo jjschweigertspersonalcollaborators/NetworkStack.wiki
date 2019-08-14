@@ -27,7 +27,7 @@ You can break out the layers into categories:
 
 ## Host Layers
 * **Transport** - Involves the transmission and reception of data segments between points in the network layer
-* **Session** - Involves managing continuous exchange of information between two nodes
+* **Session** - Involves managing continuous exchange of information between two applications
 * **Presentation** - Involves translating data between a networking service and an application
 * **Application** - High level implementation running on a single node which may or may not need to communicate with other nodes.
 
