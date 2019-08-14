@@ -13,7 +13,7 @@ Frame
 ## Structure
 
 ### PPP
-| Index | Name | Size
+| Index | Name | Size |
 |-------------|-----------------|
 | Physical    | Symbol          |
 
