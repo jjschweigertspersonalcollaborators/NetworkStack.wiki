@@ -48,3 +48,30 @@ And for a **crossover** cable configuration
 | 5 | 1 | Green | Rx - | Tx - | TP2 - | TP1 - |
 | 6 | 4 | Brown-White | Unused | Unused | TP4 + | TP3 + |
 | 7 | 3 | Brown | Unused | Unused | TP4 - | TP3 - |
+
+
+## Bit Representation
+When transmitting bits, the bits are converted to another representation depending on the device which will be transmitting them. Common transmission devices use either electrical or optical signals (fiber optics).
+
+### Electrical Signals
+To represent a bit as 0 or 1 the electrical signal needs a way to differentiate between the two states. This can be achieved by varying the voltage of the signal and deciding which voltage levels correspond to which bit states. Two possible types of transmission include **Current State Modulation** and **Transition Modulation**. Because a sender and receivers clocks are synchronized via the preamble in an ethernet frame, we assume a synchronized clock when discussing these concepts.
+
+**Current State Modulation**
+If the new voltage level is 0 volts, then this is interpreted as a 0. If the new voltage level is +/- the required voltage level, lets say 5 volts, then that is interpreted as a 1.
+
+**Transition Modulation**
+If no voltage level change has occured on each clock cycle, then the bit is interpreted as 0. If a voltage level change occurs i.e. 0 to +5, +5 to -5, -5 to 0, etc, then the bit is interpreted as a 1.
+
+## Topology
+The topology is used to describe the network at a high level in terms of it's layout. Some topology layouts include **Bus, Ring, Star, Mesh, and Hub-and-Spoke**.
+
+**Bus**
+
+
+## Bit Synchronization
+
+
+## Bandwidth
+
+
+## Multiplexing
