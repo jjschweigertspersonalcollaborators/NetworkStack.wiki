@@ -21,4 +21,4 @@ Ethernet cables today consist of 4 pairs of 2 twisted copper wire pairs. The T-5
 
 When looking at a network port face on, we will number the pins from left to right as 0 - 7.
 
-[[https://github.com/jjschweigertspersonalcollaborators/NetworkStack/|alt=EthernetPortPerspective]]
+[[https://github.com/jjschweigertspersonalcollaborators/NetworkStack/wiki/media/rj45-connector-explained.png|alt=EthernetPortPerspective]]
