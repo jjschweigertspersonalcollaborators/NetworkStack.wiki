@@ -15,10 +15,23 @@ Twisted pair cables can be either shielded or unshielded. The primary difference
 A telephone cable is generally unsuitable for data intensive transfers as this cable was designed with voice communication in mind, hence it has very low bandwidth. These cables do not require twisting and are not primarily concerned with signal loss.
 
 ## Ethernet Cable
-Ethernet cables today consist of 4 pairs of 2 twisted copper wire pairs. The T-568A and T-568B standards are used to determine the pinout of a cable depending on the configuration the cable is using (Straight-Through or Crossover). Crossover cables are used when two ethernet devices need to communicate directly and do not require a "middle man". As you will see from the pinout, if you were to use a straight-through wiring configuration, the devices would be trying to talk on the same line as well as listen on the same line. With a crossover, one end is transmitting on a line while the other is receiving on that line.
+Ethernet cables today consist of 4 pairs of 2 twisted copper wire pairs. The TIA-568A and TIA-568B standards are used to determine the pinout of a cable depending on the configuration the cable is using (Straight-Through or Crossover). Crossover cables are used when two ethernet devices need to communicate directly and do not require a "middle man". As you will see from the pinout, if you were to use a straight-through wiring configuration, the devices would be trying to talk on the same line as well as listen on the same line. With a crossover, one end is transmitting on a line while the other is receiving on that line.
 
 **T568B Standard**
 
 When looking at a network port face on, we will number the pins from left to right as 0 - 7.
 
 [[/media/rj45-connector.png|alt=EthernetPortPinout]]
+
+Using the **TIA 568B** standard we have the following pintout for a **straight-through** cable configuration
+
+| Pin Number | Color Code | Signal (10/100) | Signal (10/100/1000) |
+| ---------- | ---------- | --------------- | -------------------- |
+| 0 | Orange-White | Tx + | TP1 + |
+| 1 | Orange | Tx - | TP1 - |
+| 2 | Green-White | Rx + | TP2 + |
+| 3 | Blue | Unused | TP3 - |
+| 4 | Blue-White | Unused | TP3 + |
+| 5 | Green | Rx - | TP2 - |
+| 6 | Brown-White | Unused | TP4 + |
+| 7 | Brown | Unused | TP4 - |
