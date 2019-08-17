@@ -16,3 +16,8 @@ A telephone cable is generally unsuitable for data intensive transfers as this c
 
 ## Ethernet Cable
 Ethernet cables today consist of 4 pairs of 2 twisted copper wire pairs. The T-568A and T-568B standards are used to determine the pinout of a cable depending on the configuration the cable is using (Straight-Through or Crossover). Crossover cables are used when two ethernet devices need to communicate directly and do not require a "middle man". As you will see from the pinout, if you were to use a straight-through wiring configuration, the devices would be trying to talk on the same line as well as listen on the same line. With a crossover, one end is transmitting on a line while the other is receiving on that line.
+
+**T568B Standard**
+
+When looking at a network port face on, we will number the pins from left to right as 0 - 7.
+
