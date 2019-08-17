@@ -36,10 +36,10 @@ Using the **TIA 568B** standard we have the following pintout for a **straight-t
 | 6 | Brown-White | Unused | TP4 + |
 | 7 | Brown | Unused | TP4 - |
 
-And for a **crossover* cable configuration
+And for a **crossover** cable configuration
 
 | Source Pin Number | Destination Pin Number | Color Code | Source Signal (10/100) | Destination Signal (10/100) | Source Signal (10/100/1000) | Destination Signal (10/100/1000) |
-| ----------------- | ---------------------- | ---------- | ---------------------- | -------------------- |
+| ----------------- | ---------------------- | ---------- | ---------------------- | -------------------- | ---------------------- | -------------------- |
 | 0 | 2 | Orange-White | Tx + | Rx + | TP1 + | TP1 - |
 | 1 | 5 | Orange | Tx - | Rx - | TP1 - | TP2 - |
 | 2 | 0 | Green-White | Rx + | Tx + | TP2 + | TP1 + |
