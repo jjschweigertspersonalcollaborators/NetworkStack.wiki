@@ -66,9 +66,36 @@ If no voltage level change has occured on each clock cycle, then the bit is inte
 
 ## Topology
 
-The topology is used to describe the network at a high level in terms of it's layout. Some topology layouts include **Bus, Ring, Star, Mesh, and Hub-and-Spoke**.
+The topology is used to describe the network at a high level in terms of it's layout. Some topology layouts include **Bus, Ring, Star, Mesh, tree, Hub-and-Spoke** as well as hybrid topologies.
 
 **Bus**
+
+Each node on the network is directly connected to a common half duplex link called a bus. Each node will receive all network traffic and all traffic has equal transmission priority.
+
+[[/media/bustopology.png|alt=BusTopology]]
+
+**Ring**
+
+Creating an acyclic graph, each node is connected to the next node with the last node being connected to the first node.
+
+[[/media/ringtopology.png|alt=RingTopology]]
+
+**Star**
+
+All nodes on the network are connected to a central hub through a single cable.
+
+[[/media/startopology.png|alt=StarTopology]]
+
+**Mesh**
+
+[[/media/meshtopology.png|alt=MeshTopology]]
+
+**Tree**
+
+[[/media/treetopology.png|alt=TreeTopology]]
+
+**Hub-and-Spoke**
+
 
 
 ## Bit Synchronization
