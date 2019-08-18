@@ -17,7 +17,7 @@ A telephone cable is generally unsuitable for data intensive transfers as this c
 ## Ethernet Cable
 Ethernet cables today consist of 4 pairs of 2 twisted copper wire pairs. The TIA-568A and TIA-568B standards are used to determine the pinout of a cable depending on the configuration the cable is using (Straight-Through or Crossover). Crossover cables are used when two ethernet devices need to communicate directly and do not require a "middle man". As you will see from the pinout, if you were to use a straight-through wiring configuration, the devices would be trying to talk on the same line as well as listen on the same line. With a crossover, one end is transmitting on a line while the other is receiving on that line.
 
-**T568B Standard**
+### T568B Standard
 
 When looking at a network port face on, we will number the pins from left to right as 0 - 7.
 
@@ -56,11 +56,11 @@ When transmitting bits, the bits are converted to another representation dependi
 ### Electrical Signals
 To represent a bit as 0 or 1 the electrical signal needs a way to differentiate between the two states. This can be achieved by varying the voltage of the signal and deciding which voltage levels correspond to which bit states. Two possible types of transmission include **Current State Modulation** and **Transition Modulation**. Because a sender and receivers clocks are synchronized via the preamble in an ethernet frame, we assume a synchronized clock when discussing these concepts.
 
-**Current State Modulation**
+### Current State Modulation
 
 If the new voltage level is 0 volts, then this is interpreted as a 0. If the new voltage level is +/- the required voltage level, lets say 5 volts, then that is interpreted as a 1.
 
-**Transition Modulation**
+### Transition Modulation
 
 If no voltage level change has occured on each clock cycle, then the bit is interpreted as 0. If a voltage level change occurs i.e. 0 to +5, +5 to -5, -5 to 0, etc, then the bit is interpreted as a 1.
 
@@ -68,7 +68,7 @@ If no voltage level change has occured on each clock cycle, then the bit is inte
 
 The topology is used to describe the network at a high level in terms of it's layout. Some topology layouts include **Bus, Ring, Star (Hub-and-Spoke), Mesh, and Tree** as well as hybrid topologies.
 
-**Bus**
+### Bus
 
 Each node on the network is directly connected to a common half duplex link called a bus. Each node will receive all network traffic and all traffic has equal transmission priority.
 
@@ -76,7 +76,7 @@ Each node on the network is directly connected to a common half duplex link call
 
 <br>
 
-**Ring**
+### Ring
 
 Using a directed acyclic graph, each node is connected to the next node with the last node being connected to the first node.
 
@@ -84,7 +84,7 @@ Using a directed acyclic graph, each node is connected to the next node with the
 
 <br>
 
-**Star**
+### Star
 
 All nodes on the network are connected to a central hub through a single cable.
 
@@ -92,7 +92,7 @@ All nodes on the network are connected to a central hub through a single cable.
 
 <br>
 
-**Mesh**
+### Mesh
 
 All network nodes are connected to each other using n(n-1)/2 physical channels to link n devices
 
@@ -100,7 +100,7 @@ All network nodes are connected to each other using n(n-1)/2 physical channels t
 
 <br>
 
-**Tree**
+### Tree
 
 Following a standard tree structure, this topology consists of a tree root node and children nodes, each child node has a parent. Leaf nodes have no children and only have a parent.
 
