@@ -147,3 +147,14 @@ Dynamically allocates time slots on an as needed basis instead of static allocat
 ### Frequency Division Multiplexing (FDM)
 
 As with broadband, the medium is divided into various channels based on frequencies and each session is transmitted over a different channel.
+
+## Hardware
+
+Some pieces of hardware associated with the physical layer
+
+### Cables
+
+ 
+
+### Devices
+
