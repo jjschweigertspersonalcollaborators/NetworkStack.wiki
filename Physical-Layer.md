@@ -110,8 +110,40 @@ Following a standard tree structure, this topology consists of a tree root node 
 
 ## Bit Synchronization
 
+To synchronize the sending/receiving of bits, there are two types of communication that can occur.
+
+### Asynchronous
+
+Start/stop byte(s) are used to indicate when a transmissions start and end when being received. The sender will pack in this byte and the receiver will know what this byte means
+
+### Synchronous
+
+Communication is synchronized by a reference clock which both sender and receiver will sync with.
 
 ## Bandwidth
 
+Two categories of bands
+
+### Broadband
+
+The bandwidth is divided into separate channels but only a single channel is active at any given time. As an example, cable television offers a broad range of channels to pick from, however, you will only access the channels one at a time and not all at once. Another example is a multi lane highway, if we had all of the space but only allowed a single line of cars this would not utilize the full space of the highway. Dividing the highway up into lanes allows multiple vehicles to travel, even at different paces, on the same highway.
+
+### Baseband
+
+Unlike broadband, nothing is divided up and the entire bandwidth is used to transmit and receive data.
 
 ## Multiplexing
+
+A few methods to multiplex a cable
+
+### Time Division Multiplexing (TDM)
+
+Each session takes turns using time slots to share the medium between all users. Division of time doesnt have to be equal among the sessions, a so called jagged time topology can be used. For baseband, this means that at any given time a session is using the full bandwidth of the cable.
+
+### Statistical Time Division Multiplexing (StatTDM)
+
+Dynamically allocates time slots on an as needed basis instead of static allocation
+
+### Frequency Division Multiplexing (FDM)
+
+As with broadband, the medium is divided into various channels based on frequencies and each session is transmitted over a different channel.
