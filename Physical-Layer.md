@@ -122,7 +122,7 @@ Communication is synchronized by a reference clock which both sender and receive
 
 ## Bandwidth
 
-Two categories of bands
+The theoretical number of bits per second a medium could transfer data. Throughput is the transfer speed in reality and is effected by many things including latency. There is also a Cisco term called Goodput which is the throughput minus the traffic overhead.
 
 ### Broadband
 
