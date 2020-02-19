@@ -3,6 +3,9 @@
 ## Background
 This layer provides the physical and structural means for transmitting and receiving raw bits as signals. At this layer, the representation of bits is converted into signals of varying types. Two common signal types are electromagnetic and optical signals, but signals can be of many other types. This layer primarily consists of transmission like devices such as repeaters, cables, hubs, NIC's, and connectors.
 
+## Analog Vs. Digital Signals
+Analog signals are continuously flowing signals where there are potentially an infinite number of possible values. These signals are error-prone due to noise over extended distances. Digital signals are discrete signals which mean they are not continuous, this is due to the fact that they are a result of quantizing the analog signal over a discrete period. This also means they have a discrete number of possible values due to the fact the signal is quantized. Digital signals are also less error prone over longer distances than analog. Generally, we would not care much if some signal was lost in an analog signal, however, if any information is lost for a discrete signal, this can have dire consequences on the receiving end.
+
 ## Cables
 
 ### Coaxial
